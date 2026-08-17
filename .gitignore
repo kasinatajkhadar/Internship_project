@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Project Data and Models (reproduced locally)
+dataset/*.csv
+models/*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
